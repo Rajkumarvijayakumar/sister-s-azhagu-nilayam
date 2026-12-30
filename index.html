@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sister's அழகு நிலையம் - Bridal Beauty &amp; Care</title>
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="apple-touch-icon" href="assets/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <script src="js/scroll-reset.js"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Refined Luxury Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+</head>
+<body class="antialiased selection:bg-royalPink selection:text-white">
+  <!-- Ambient Lighting Orbs -->
+  <div class="ambient-orb w-72 h-72 bg-royalPink -top-20 -left-20"></div>
+  <div class="ambient-orb w-80 h-80 bg-luxuryGold top-1/3 -right-24"></div>
+
+  <!-- Sticky Luxury Navigation Header -->
+  <header class="sticky top-0 z-40 bg-obsidian/85 backdrop-blur-md border-b border-luxuryGold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-2">
+      <!-- Brand Wordmark -->
+      <a href="#top" class="flex items-center gap-2.5 group focus:outline-none focus:ring-2 focus:ring-lightGold rounded-lg p-1">
+        <div id="logoSlot" class="w-10 h-10 shrink-0"></div>
+        <div class="w-32 sm:w-44">
+  <img src="assets/name-top.png" alt="Sister's அழகு நிலையம்" class="w-full h-auto" />
+  <img src="assets/name-sub.png" alt="Bridal Beauty and Care" class="w-3/4 h-auto mt-1" />
+</div>
+      </a>
+
+      <!-- Header Right Controls -->
+      <div class="flex items-center gap-0.5 sm:gap-2">
+        <a
+          href="#services"
+          class="inline-flex items-center whitespace-nowrap px-0.5 sm:px-3 py-2 text-[10px] sm:text-xs font-medium text-warmCream hover:text-lightGold transition rounded-lg"
+        >
+          Services
+        </a>
+        <a
+          href="#hairstyles"
+          class="inline-flex items-center whitespace-nowrap px-0.5 sm:px-3 py-2 text-[10px] sm:text-xs font-medium text-warmCream hover:text-lightGold transition rounded-lg"
+        >
+          Hairstyles
+        </a>
+        <a
+          href="#contact"
+          class="inline-flex items-center whitespace-nowrap px-0.5 sm:px-3 py-2 text-[10px] sm:text-xs font-medium text-warmCream hover:text-lightGold transition rounded-lg"
+        >
+          Contact
+        </a>
+
+      </div>
+    </div>
+  </header>
+  <img id="flyLogo" src="assets/logo.png" alt="Sister's அழகு நிலையம் logo" />
+
+  <main id="top" class="relative z-10">
+    <!-- Hero Section with Floral Corner SVG Flourishes -->
+    <section class="relative overflow-hidden pt-24 pb-12 lg:pt-12 sm:pb-16 px-4 sm:px-6">
+      <!-- Decorative Corner Floral Flourish (Top Left) -->
+      <svg class="pointer-events-none absolute top-0 left-0 w-32 sm:w-48 h-32 sm:h-48 text-luxuryGold/30" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <path d="M10 10C60 10 90 40 90 90M10 35C45 35 65 55 65 90M35 10C35 45 55 65 90 65" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="90" cy="90" r="5" fill="#e91e63" fill-opacity="0.7"/>
+        <circle cx="38" cy="38" r="4" fill="#d4af37" fill-opacity="0.8"/>
+        <path d="M22 22C30 12 42 18 32 30C20 40 14 28 22 22Z" fill="#e91e63" fill-opacity="0.45"/>
+      </svg>
+
+      <!-- Decorative Corner Floral Flourish (Top Right) -->
+      <svg class="pointer-events-none absolute top-0 right-0 w-32 sm:w-48 h-32 sm:h-48 text-luxuryGold/30 -scale-x-100" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <path d="M10 10C60 10 90 40 90 90M10 35C45 35 65 55 65 90M35 10C35 45 55 65 90 65" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="90" cy="90" r="5" fill="#e91e63" fill-opacity="0.7"/>
+        <circle cx="38" cy="38" r="4" fill="#d4af37" fill-opacity="0.8"/>
+        <path d="M22 22C30 12 42 18 32 30C20 40 14 28 22 22Z" fill="#e91e63" fill-opacity="0.45"/>
+      </svg>
+
+      <div class="max-w-5xl mx-auto text-center">
+     <h1 class="w-full max-w-xl mx-auto">
+  <img src="assets/name-top.png" alt="Sister's அழகு நிலையம்" class="w-full h-auto" />
+  <img src="assets/name-sub.png" alt="Bridal Beauty and Care" class="w-3/4 h-auto mx-auto mt-2" />
+</h1>
+        <!-- <h1 class="font-cinzel text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-wide text-gold-gradient leading-tight">
+          <p>Sister's</p><p class="text-2xl sm:text-4xl mt-2">அழகு நிலையம்</p>
+        </h1> -->
+        <!-- <p class="mt-1 font-cinzel text-sm sm:text-xl tracking-[0.22em] text-warmCream uppercase">
+          Bridal Beauty &amp; Care
+        </p> -->
+        <p class="mt-3 font-playfair italic text-lg sm:text-2xl text-gold-gradient">
+          “Your beauty, our passion”
+        </p>
+
+        <!-- Hero Banner Showcase ('Visiting Card.png') -->
+        <div class="mt-8 max-w-4xl mx-auto perspective-stage reveal-3d">
+          <div class="card-3d rounded-3xl overflow-hidden gold-border bg-obsidianCard p-2 sm:p-3">
+            <div class="relative rounded-2xl overflow-hidden aspect-[16/9] bg-gradient-to-br from-black via-[#1c0c14] to-black">
+              <img
+                src="assets/visiting_card.png"
+                alt="Sister's அழகு நிலையம் – Bridal Beauty & Care official banner showing Bridal Makeup, Saree Pre-pleating, Mehendi, Facial, and Tailoring"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; document.getElementById('bannerFallback').classList.remove('hidden');"
+              />
+              <!-- Styled Fallback if Visiting Card.png is not located beside index.html -->
+              <div
+                id="bannerFallback"
+                class="hidden absolute inset-0 flex flex-col items-center justify-center text-center p-6 bg-gradient-to-br from-[#190810] via-obsidian to-[#211608]"
+              >
+                <svg class="w-12 h-12 text-lightGold mb-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/>
+                </svg>
+                <p class="font-cinzel text-2xl sm:text-4xl font-bold text-pink-gradient"> Sister's அழகு நிலையம்</p>
+                <p class="font-cinzel text-xs sm:text-base tracking-widest text-lightGold mt-1">
+                  BRIDAL BEAUTY &amp; CARE
+                </p>
+                <p class="font-playfair italic text-warmCream/90 mt-2">Your beauty, our passion</p>
+                <p class="text-[11px] text-warmCream/60 mt-4 px-3 py-1 rounded-full border border-luxuryGold/30">
+                  Place <code class="text-lightGold">Visiting Card.jpg</code> in the same folder to display your banner
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary Hero CTAs -->
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+          <a
+            href="#services"
+            class="touch-btn btn-pink inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold text-sm sm:text-base"
+          >
+            Explore Services
+          </a>
+          <a
+            href="#hairstyles"
+            class="touch-btn btn-gold-outline inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-semibold text-sm sm:text-base"
+          >
+            View 21 Hairstyles
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES MENU SECTION (6 Banner Services) -->
+    <section id="services" class="py-12 sm:py-16 px-4 sm:px-6 max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10 reveal-3d">
+        <span class="text-xs font-semibold tracking-[0.25em] uppercase text-rosePink">
+          Signature Offerings
+        </span>
+        <h2 class="mt-2 font-cinzel text-2xl sm:text-4xl font-bold text-gold-gradient">
+          Our Bridal Services
+        </h2>
+        <div class="mt-3 flex items-center justify-center gap-3">
+          <span class="h-px w-12 bg-luxuryGold/50"></span>
+          <span class="w-2 h-2 rotate-45 bg-rosePink"></span>
+          <span class="h-px w-12 bg-luxuryGold/50"></span>
+        </div>
+        <p class="mt-3 text-sm sm:text-base text-warmCream/80">
+          Crafted with South Indian bridal elegance for your special day.
+        </p>
+      </div>
+
+      <!-- 6 Service Cards Grid -->
+      <div
+        id="servicesGrid"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 perspective-stage"
+      >
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- HAIRSTYLES GALLERY SECTION (21 Supplied Hairstyle Cards) -->
+    <section id="hairstyles" class="py-12 sm:py-16 px-4 sm:px-6 max-w-7xl mx-auto border-t border-luxuryGold/20">
+      <div class="text-center max-w-3xl mx-auto mb-8 reveal-3d">
+        <span class="text-xs font-semibold tracking-[0.25em] uppercase text-rosePink">
+          Exclusive Lookbook
+        </span>
+        <h2 class="mt-2 font-cinzel text-2xl sm:text-4xl font-bold text-gold-gradient">
+          Bridal Hairstyles Gallery
+        </h2>
+        <div class="mt-3 flex items-center justify-center gap-3">
+          <span class="h-px w-12 bg-luxuryGold/50"></span>
+          <span class="w-2 h-2 rotate-45 bg-rosePink"></span>
+          <span class="h-px w-12 bg-luxuryGold/50"></span>
+        </div>
+        <p class="mt-3 text-sm sm:text-base text-warmCream/80">
+          Browse all <strong class="text-lightGold">21 signature hairstyles</strong>. Tap any image for a full-screen view or book that style directly.
+        </p>
+      </div>
+
+      <!-- Category Filter Bar -->
+      <div
+        role="tablist"
+        aria-label="Filter hairstyles by category"
+        class="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-6"
+        id="filterBar"
+      >
+        <!-- Filter buttons rendered via JS -->
+      </div>
+
+      <!-- Hairstyles Cards Grid -->
+      <div
+        id="hairstylesGrid"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 perspective-stage"
+      >
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="relative z-10 mt-12 border-t border-luxuryGold/25 bg-black/70 py-10 px-4 sm:px-6 text-center scroll-mt-24">
+    <div class="max-w-4xl mx-auto">
+      <p class="font-cinzel text-xl font-bold text-gold-gradient tracking-wider">Sister's அழகு நிலையம்</p>
+      <p class="font-playfair italic text-rosePink text-base mt-1">Your beauty, our passion</p>
+      <p class="mt-4 text-xs sm:text-sm text-warmCream/75">
+        Bridal Makeup • Saree Pre-pleating &amp; Box Folding • Mehendi • Facial • Tailoring • Bridal Hairstyles
+      </p>
+      <div class="mt-5 flex flex-wrap justify-center gap-3">
+        <a
+          href="https://wa.me/919710631020"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open WhatsApp chat with +91 9710631020"
+          title="WhatsApp +91 9710631020"
+          class="touch-btn btn-gold-outline px-3 py-2 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-2"
+        >
+          <svg class="w-5 h-5 text-[#25D366]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.04 0C5.4 0 .02 5.4.02 12.02c0 2.12.56 4.19 1.62 6L0 24l6.16-1.61a12 12 0 0 0 5.88 1.5h.01c6.64 0 12.04-5.4 12.04-12.03a11.9 11.9 0 0 0-3.57-8.38zM12.05 21.86a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.65.96.97-3.56-.24-.37a9.83 9.83 0 0 1-1.51-5.29c0-5.43 4.42-9.85 9.86-9.85a9.78 9.78 0 0 1 6.97 2.88 9.78 9.78 0 0 1 2.88 6.98c0 5.43-4.42 9.84-9.84 9.84zm5.4-7.37c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.29-.77.98-.95 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.51-1.79-1.69-2.09-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52h-.58c-.2 0-.52.07-.8.37-.28.3-1.05 1.03-1.05 2.52s1.08 2.92 1.23 3.12c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.37.2 1.88.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35z"/></svg>
+          <span>+91 9710631020</span>
+        </a>
+        <a
+          href="https://wa.me/917339279805"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open WhatsApp chat with +91 7339279805"
+          title="WhatsApp +91 7339279805"
+          class="touch-btn btn-gold-outline px-3 py-2 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-2"
+        >
+          <svg class="w-5 h-5 text-[#25D366]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.04 0C5.4 0 .02 5.4.02 12.02c0 2.12.56 4.19 1.62 6L0 24l6.16-1.61a12 12 0 0 0 5.88 1.5h.01c6.64 0 12.04-5.4 12.04-12.03a11.9 11.9 0 0 0-3.57-8.38zM12.05 21.86a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.65.96.97-3.56-.24-.37a9.83 9.83 0 0 1-1.51-5.29c0-5.43 4.42-9.85 9.86-9.85a9.78 9.78 0 0 1 6.97 2.88 9.78 9.78 0 0 1 2.88 6.98c0 5.43-4.42 9.84-9.84 9.84zm5.4-7.37c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.29-.77.98-.95 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.51-1.79-1.69-2.09-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52h-.58c-.2 0-.52.07-.8.37-.28.3-1.05 1.03-1.05 2.52s1.08 2.92 1.23 3.12c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.37.2 1.88.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35z"/></svg>
+          <span>+91 7339279805</span>
+        </a>
+      </div>
+      <p class="mt-6 text-[11px] text-warmCream/50">
+        © 2026 Sister's அழகு நிலையம் – Bridal Beauty &amp; Care.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: ENLARGED HAIRSTYLE LIGHTBOX                                  -->
+  <!-- ===================================================================== -->
+  <div
+    id="lightboxModal"
+    class="fixed inset-0 z-50 hidden modal-backdrop flex items-center justify-center p-3 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+  >
+    <div class="relative w-full max-w-5xl bg-obsidianCard gold-border rounded-3xl overflow-y-auto shadow-2xl max-h-[95dvh]">
+      <!-- Close Button -->
+      <button
+        id="closeLightboxBtn"
+        type="button"
+        aria-label="Close enlarged hairstyle view"
+        class="touch-btn absolute top-3 right-3 z-20 w-11 h-11 rounded-full bg-black/75 border border-lightGold/60 text-lightGold flex items-center justify-center hover:bg-royalPink hover:text-white transition"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <!-- Image Display -->
+      <div id="lightboxStage" class="relative bg-black overflow-x-hidden overflow-y-auto max-h-[70dvh] overscroll-contain" style="touch-action:none;">
+        <img
+          id="lightboxImg"
+          src=""
+          alt=""
+          class="block w-full h-auto max-h-none max-w-none object-contain transition-none"
+        />
+        <div
+          id="lightboxFallback"
+          class="hidden flex flex-col items-center justify-center text-center p-8"
+        >
+          <span class="text-4xl mb-2">✨</span>
+          <p id="lightboxFallbackText" class="font-cinzel text-2xl font-bold text-gold-gradient"></p>
+          <p class="text-xs text-warmCream/65 mt-2">Image file not found in folder</p>
+        </div>
+      </div>
+      <!-- Details & Actions -->
+      <div class="p-4 sm:p-6 border-t border-luxuryGold/25 bg-obsidianCard">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <span id="lightboxCategory" class="text-[11px] uppercase tracking-widest text-rosePink font-semibold"></span>
+            <h3 id="lightboxTitle" class="font-cinzel text-xl sm:text-2xl font-bold text-gold-gradient"></h3>
+          </div>
+        </div>
+        <p id="lightboxDesc" class="mt-2 text-xs sm:text-sm text-warmCream/80"></p>
+
+        <div class="mt-4 grid grid-cols-1 gap-3">
+          <button
+            id="lightboxBookBtn"
+            type="button"
+            class="touch-btn btn-pink rounded-full font-semibold text-sm flex items-center justify-center gap-2"
+          >
+            I Want This
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: BOOKING FLOW (2-STEP FORM -> REVIEW -> WHATSAPP 1 & 2)       -->
+  <!-- ===================================================================== -->
+  <div
+    id="bookingModal"
+    class="fixed inset-0 z-50 hidden modal-backdrop flex items-center justify-center p-3 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bookingModalTitle"
+  >
+    <div class="relative w-full max-w-xl bg-obsidianCard gold-border rounded-3xl overflow-hidden shadow-2xl max-h-[92vh] flex flex-col">
+      <!-- Header -->
+      <div class="px-5 py-4 border-b border-luxuryGold/25 flex items-center justify-between bg-black/40">
+        <div>
+          <p class="text-[10px] uppercase tracking-[0.2em] text-rosePink font-semibold">Sister's அழகு நிலையம் – Booking</p>
+          <h3 id="bookingModalTitle" class="font-cinzel text-lg sm:text-xl font-bold text-gold-gradient">
+            Book Your Appointment
+          </h3>
+        </div>
+        <button
+          id="closeBookingBtn"
+          type="button"
+          aria-label="Close booking form"
+          class="touch-btn w-10 h-10 rounded-full border border-luxuryGold/40 text-lightGold flex items-center justify-center hover:bg-royalPink hover:text-white transition"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Scrollable Body -->
+      <div class="p-5 overflow-y-auto flex-1">
+        <!-- STEP 1: Booking Form -->
+        <form id="bookingForm" novalidate class="space-y-4">
+          <div>
+            <label for="custName" class="block text-xs font-medium text-lightGold mb-1">
+              Customer Name <span class="text-rosePink">*</span>
+            </label>
+            <input id="custName" type="text" required placeholder="Enter your full name" class="w-full touch-btn rounded-xl bg-black/70 border border-luxuryGold/35 px-3.5 py-2.5 text-sm text-warmCream placeholder-warmCream/40 focus:outline-none focus:border-rosePink" />
+            <p id="custNameError" class="hidden mt-1 text-xs text-rosePink" role="alert">Enter your name.</p>
+          </div>
+          
+          <div>
+            <p id="bookingServiceLabel" class="block text-xs font-medium text-lightGold mb-1">
+              Choose Service <span class="text-rosePink">*</span>
+            </p>
+            <div id="bookingServiceChoices" role="group" aria-labelledby="bookingServiceLabel" class="grid grid-cols-2 gap-2">
+              <label class="min-h-[42px] flex items-center gap-2 rounded-xl border border-luxuryGold/35 bg-black/70 px-2.5 py-2 text-xs text-warmCream">
+                <input type="checkbox" value="Bridal Makeup" class="booking-service-check h-4 w-4 shrink-0" />
+                <span>Bridal Makeup</span>
+              </label>
+              <label class="min-h-[42px] flex items-center gap-2 rounded-xl border border-luxuryGold/35 bg-black/70 px-2.5 py-2 text-xs text-warmCream">
+                <input type="checkbox" value="Saree Pre-pleating &amp; Box Folding" class="booking-service-check h-4 w-4 shrink-0" />
+                <span>Saree Pre-pleating &amp; Box Folding</span>
+              </label>
+              <label class="min-h-[42px] flex items-center gap-2 rounded-xl border border-luxuryGold/35 bg-black/70 px-2.5 py-2 text-xs text-warmCream">
+                <input type="checkbox" value="Mehendi" class="booking-service-check h-4 w-4 shrink-0" />
+                <span>Mehendi</span>
+              </label>
+              <label class="min-h-[42px] flex items-center gap-2 rounded-xl border border-luxuryGold/35 bg-black/70 px-2.5 py-2 text-xs text-warmCream">
+                <input type="checkbox" value="Facial" class="booking-service-check h-4 w-4 shrink-0" />
+                <span>Facial</span>
+              </label>
+              <label class="min-h-[42px] flex items-center gap-2 rounded-xl border border-luxuryGold/35 bg-black/70 px-2.5 py-2 text-xs text-warmCream">
+  <input type="checkbox" value="Tailoring" class="booking-service-check h-4 w-4 shrink-0" />
+  <span>Tailoring</span>
+</label>
+<label class="min-h-[42px] flex items-center gap-2 rounded-xl border border-luxuryGold/35 bg-black/70 px-2.5 py-2 text-xs text-warmCream">
+  <input type="checkbox" value="Hairstyle" class="booking-service-check h-4 w-4 shrink-0" />
+  <span>Hairstyle</span>
+</label>
+            </div>
+            <p id="bookingServiceError" class="hidden mt-1 text-xs text-rosePink" role="alert">Choose a service.</p>
+          </div>
+
+          <div id="selectedHairstyleField" class="hidden">
+            <label for="selectedService" class="block text-xs font-medium text-lightGold mb-1">
+              Selected Hairstyle
+            </label>
+            <input
+              id="selectedService"
+              type="text"
+              readonly
+              tabindex="-1"
+              aria-readonly="true"
+              class="w-full touch-btn rounded-xl bg-black/70 border border-luxuryGold/35 px-3.5 py-2.5 text-sm text-warmCream cursor-default select-none pointer-events-none"
+            />
+          </div>
+
+          <div>
+            <label for="functionType" class="block text-xs font-medium text-lightGold mb-1">
+              Function Type <span class="text-rosePink">*</span>
+            </label>
+            <select
+              id="functionType" required
+              class="booking-themed-select w-full touch-btn rounded-xl bg-black/70 border border-luxuryGold/35 px-3.5 py-2.5 text-sm text-warmCream focus:outline-none focus:border-rosePink focus:ring-1 focus:ring-rosePink"
+            >
+              <option value="" disabled selected hidden>Choose Function Type</option>
+              <option value="Wedding">Wedding</option>
+              <option value="Reception">Reception</option>
+              <option value="Engagement">Engagement</option>
+              <option value="Puberty Function">Puberty Function</option>
+              <option value="Baby Shower">Baby Shower</option>
+              <option value="Party / Other">Party / Other</option>
+            </select>
+            <p id="functionTypeError" class="hidden mt-1 text-xs text-rosePink" role="alert">Choose a function type.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="functionDate" class="block text-xs font-medium text-lightGold mb-1">
+                Function Date <span class="text-rosePink">*</span>
+              </label>
+              <div class="relative">
+  <input id="functionDate" type="date" required class="peer booking-date-input absolute inset-0 z-10 w-full h-full opacity-0 cursor-pointer" />
+  <div aria-hidden="true" class="touch-btn w-full flex items-center justify-between rounded-xl bg-black/70 border border-luxuryGold/35 px-3.5 py-2.5 text-base text-warmCream peer-focus:border-rosePink">
+    <span id="functionDateDisplay">dd/mm/yyyy</span>
+    <svg class="w-5 h-5 shrink-0 text-lightGold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect x="3" y="5" width="18" height="16" rx="2" />
+  <path d="M16 3v4M8 3v4M3 10h18" />
+</svg>
+  </div>
+</div>
+              <p id="functionDateError" class="hidden mt-1 text-xs text-rosePink" role="alert">Select today or a future date.</p>
+            </div>
+            <div>
+              <label for="openTimePickerBtn" class="block text-xs font-medium text-lightGold mb-1">
+                Preferred Time <span class="text-rosePink">*</span>
+              </label>
+              <button
+                id="openTimePickerBtn"
+                type="button"
+                aria-haspopup="dialog"
+                aria-controls="timePickerModal"
+                class="touch-btn w-full rounded-xl bg-black/70 border border-luxuryGold/35 px-3.5 py-2.5 text-left text-base text-warmCream flex items-center justify-between gap-3 focus:outline-none focus:border-rosePink focus:ring-1 focus:ring-rosePink"
+              >
+                <span id="functionTimeDisplay" class="text-warmCream/45">--:-- --</span>
+                <svg class="w-5 h-5 shrink-0 text-lightGold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3.5 2" />
+                </svg>
+              </button>
+              <input id="functionTime" type="hidden" required />
+              <p id="functionTimeError" class="hidden mt-1 text-xs text-rosePink" role="alert">Select an hour, minute, and AM or PM.</p>
+            </div>
+          </div>
+
+          <input id="custAddress" type="hidden" />
+
+          <!-- GPS Current Location Share -->
+   <div class="rounded-2xl border border-luxuryGold/25 bg-black/40 p-3.5 space-y-2">
+  <p class="text-xs font-semibold text-lightGold">Function Location *</p>
+  <div class="relative">
+  <input id="mapSearch" autocomplete="off"  type="search" placeholder="  Search Google Map" class="w-full rounded-xl bg-black/70 border border-luxuryGold/35 pl-3 pr-14 py-2 text-base" style="min-height:44px" />
+  <button id="shareLocationBtn" type="button" aria-label="Search" class="absolute right-1 top-1 h-9 w-11 rounded-lg btn-gold-outline">🔍</button>
+</div>
+  <iframe id="gmap" title="Function location map" class="hidden w-full rounded-xl" style="height:320px;border:0"></iframe>
+  <button id="okPin" type="button" class="hidden touch-btn btn-pink w-full rounded-full text-sm">📍 Pin the Location</button>
+  <p id="locationStatus" role="status" class="hidden text-xs"></p>
+  <p id="locationValidationError" class="hidden text-xs text-rosePink">Please search and pin the location.</p>
+</div>
+
+          <button
+            type="submit"
+            class="touch-btn w-full btn-pink rounded-full font-semibold text-sm sm:text-base py-3"
+          >
+            Review Booking Details →
+          </button>
+        </form>
+
+        <!-- STEP 2: Review & WhatsApp Dual-Send -->
+        <div id="bookingReview" class="hidden space-y-4">
+          <div class="rounded-2xl border border-luxuryGold/40 bg-black/50 p-4 space-y-2 text-sm">
+            <p class="font-cinzel text-sm font-bold text-lightGold border-b border-luxuryGold/20 pb-2">
+              Please Review Your Details
+            </p>
+            <div id="reviewSummary" class="space-y-1.5 text-xs sm:text-sm text-warmCream/90"></div>
+          </div>
+
+          <!-- Important Honest Notice -->
+          <div class="rounded-xl border border-rosePink/35 bg-royalPink/10 p-3 text-xs text-warmCream/90 leading-relaxed">
+            <strong>Important:</strong> A website cannot send WhatsApp messages automatically. Please tap <strong>each</strong> WhatsApp button below, review the pre-filled message, and press <strong>Send</strong> inside both chats.
+          </div>
+
+          <!-- Dual WhatsApp Buttons -->
+          <div class="space-y-2.5">
+            <a
+              id="waLink1"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Send booking to WhatsApp chat with plus 91 9710631020"
+              class="touch-btn w-full flex items-center justify-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-black font-bold text-sm py-3 px-4 transition shadow-lg"
+            >
+              💬 Send to WhatsApp: +91 9710631020
+            </a>
+
+            <a
+              id="waLink2"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Send booking to WhatsApp chat with plus 91 7339279805"
+              class="touch-btn w-full flex items-center justify-center gap-2 rounded-full bg-[#128C7E] hover:bg-[#0f766a] text-white font-bold text-sm py-3 px-4 transition shadow-lg border border-emerald-400/40"
+            >
+              💬 Send to WhatsApp: +91 7339279805
+            </a>
+          </div>
+
+          <button
+            id="editBookingBtn"
+            type="button"
+            class="touch-btn w-full text-xs text-warmCream/70 hover:text-lightGold underline pt-1"
+          >
+            ← Edit Booking Details
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Consistent cross-device 12-hour time picker -->
+  <div
+    id="timePickerModal"
+    class="fixed inset-0 z-[70] hidden modal-backdrop flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="timePickerTitle"
+  >
+    <div class="w-full max-w-sm max-h-[calc(100dvh-2rem)] overflow-y-auto bg-obsidianCard gold-border rounded-3xl p-5 sm:p-6 shadow-2xl">
+      <p class="text-[10px] uppercase tracking-[0.2em] text-rosePink font-semibold">Appointment time</p>
+      <h3 id="timePickerTitle" class="mt-1 font-cinzel text-xl font-bold text-gold-gradient">Select Time</h3>
+      <div class="mt-4 flex items-center justify-center gap-2">
+        <button id="timePickerHour" type="button" data-time-part="hour" aria-pressed="true" class="time-part-btn touch-btn min-w-14 rounded-xl bg-black/60 px-3 text-3xl font-semibold text-warmCream">05</button>
+        <span class="text-3xl text-warmCream/90">:</span>
+        <button id="timePickerMinute" type="button" data-time-part="minute" aria-pressed="false" class="time-part-btn touch-btn min-w-14 rounded-xl bg-black/40 px-3 text-3xl font-semibold text-warmCream">00</button>
+        <div class="ml-1 flex flex-col gap-1.5" role="group" aria-label="AM or PM">
+          <button type="button" data-time-period="AM" aria-pressed="true" class="time-period-btn touch-btn w-14 rounded-xl border border-luxuryGold/35 bg-black/60 text-xs text-warmCream font-semibold">a.m.</button>
+          <button type="button" data-time-period="PM" aria-pressed="false" class="time-period-btn touch-btn w-14 rounded-xl border border-luxuryGold/35 bg-black/60 text-xs text-warmCream font-semibold">p.m.</button>
+        </div>
+      </div>
+      <div id="timePickerDial" class="time-clock-dial mt-4" role="group" aria-label="Choose time on the clock face">
+        <div id="timePickerHand" class="time-clock-hand" aria-hidden="true"></div>
+        <div class="time-clock-center" aria-hidden="true"></div>
+      </div>
+      <p id="timePickerError" class="hidden mt-3 text-xs text-rosePink" role="alert">Choose an hour, minute, and AM or PM.</p>
+      <div class="mt-5 flex items-center justify-end gap-2">
+        <button id="cancelTimePickerBtn" type="button" class="touch-btn px-4 rounded-full border border-luxuryGold/35 text-warmCream/80">Cancel</button>
+        <button id="confirmTimePickerBtn" type="button" class="touch-btn btn-pink px-5 rounded-full font-semibold">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: AI HAIRSTYLE TRY-ON STUDIO                                   -->
+  <!-- ===================================================================== -->
+  <div
+    id="tryOnModal"
+    class="fixed inset-0 z-50 hidden modal-backdrop flex items-center justify-center p-3 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="tryOnTitle"
+  >
+    <div class="relative w-full max-w-2xl bg-obsidianCard gold-border rounded-3xl overflow-hidden shadow-2xl max-h-[92vh] flex flex-col">
+      <!-- Header -->
+      <div class="px-5 py-4 border-b border-luxuryGold/25 flex items-center justify-between bg-black/40">
+        <div>
+          <p class="text-[10px] uppercase tracking-[0.2em] text-rosePink font-semibold">Interactive Preview</p>
+          <h3 id="tryOnTitle" class="font-cinzel text-lg sm:text-xl font-bold text-gold-gradient">
+            AI Hairstyle Try-On
+          </h3>
+        </div>
+        <button
+          id="closeTryOnBtn"
+          type="button"
+          aria-label="Close hairstyle try-on"
+          class="touch-btn w-10 h-10 rounded-full border border-luxuryGold/40 text-lightGold flex items-center justify-center hover:bg-royalPink hover:text-white transition"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="p-5 overflow-y-auto flex-1 space-y-4">
+        <!-- Privacy & Disclaimer -->
+        <div class="rounded-xl border border-luxuryGold/30 bg-black/50 p-3 text-[11px] sm:text-xs text-warmCream/85 leading-relaxed">
+          <strong class="text-lightGold">Privacy &amp; Preview Note:</strong> Your camera or uploaded photo stays strictly inside your browser for this preview and is never stored on any server. Any AI/visual preview is for <em>reference only</em> and is not a guaranteed final salon result.
+        </div>
+
+        <!-- Source Buttons -->
+        <div class="flex flex-wrap gap-3">
+          <button
+            id="startCameraBtn"
+            type="button"
+            class="touch-btn flex-1 btn-gold-outline rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-2"
+          >
+            📷 Use Camera
+          </button>
+          <label
+            class="touch-btn flex-1 btn-pink rounded-full px-4 py-2.5 text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-2 cursor-pointer"
+          >
+            🖼️ Upload Photo
+            <input id="photoUploadInput" type="file" accept="image/*" class="hidden" />
+          </label>
+        </div>
+
+        <!-- Live Camera Stream Area -->
+        <div id="cameraArea" class="hidden rounded-2xl overflow-hidden border border-luxuryGold/40 bg-black relative">
+          <video id="cameraVideo" autoplay playsinline class="w-full max-h-64 object-cover"></video>
+          <div class="p-3 flex items-center justify-center gap-3 bg-obsidianCard">
+            <button id="capturePhotoBtn" type="button" class="touch-btn btn-pink px-6 py-2 rounded-full text-xs font-semibold">
+              Capture Photo
+            </button>
+            <button id="stopCameraBtn" type="button" class="touch-btn btn-gold-outline px-4 py-2 rounded-full text-xs font-semibold">
+              Cancel
+            </button>
+          </div>
+        </div>
+        <canvas id="captureCanvas" class="hidden"></canvas>
+
+        <!-- Error / Unavailable Notice -->
+        <p id="tryOnNotice" class="hidden text-xs text-amber-300 bg-amber-500/10 border border-amber-400/35 rounded-xl px-3.5 py-2.5"></p>
+
+        <!-- Side-by-Side Comparison Preview -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="rounded-2xl border border-luxuryGold/30 bg-black/60 p-2 text-center">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-warmCream/70 mb-2">Your Photo</p>
+            <div class="aspect-[3/4] rounded-xl overflow-hidden bg-obsidian flex items-center justify-center">
+              <img id="userPreviewImg" src="" alt="Your uploaded or captured photo" class="hidden w-full h-full object-cover" />
+              <span id="userPreviewPlaceholder" class="text-xs text-warmCream/45 px-4">
+                Use Camera or Upload a Photo to compare with this hairstyle
+              </span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-rosePink/40 bg-black/60 p-2 text-center">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-rosePink mb-2">
+              Reference: <span id="tryOnStyleName" class="text-lightGold"></span>
+            </p>
+            <div class="aspect-[3/4] rounded-xl overflow-hidden bg-obsidian flex items-center justify-center">
+              <img id="tryOnRefImg" src="" alt="Selected hairstyle reference" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Continue to Booking -->
+        <div class="pt-2">
+          <button
+            id="tryOnContinueBtn"
+            type="button"
+            class="touch-btn w-full btn-pink rounded-full font-semibold text-sm sm:text-base py-3"
+          >
+            Continue to WhatsApp Booking with This Style →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: DATA, 3D SCROLL EFFECTS, MODALS, CAMERA, GEOLOCATION & WA -->
+  <!-- ===================================================================== -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
